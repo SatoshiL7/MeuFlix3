@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>MeuFlix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FONTE -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topo">
+  <div class="logo">MeuFlix</div>
+
+  <input 
+    type="text" 
+    class="busca" 
+    placeholder="Buscar filme..."
+  >
+</header>
+
+<nav class="topo-categorias">
+  <button onclick="filtrar('todos')" class="ativo">Todos</button>
+  <button onclick="filtrar('filme')">Filmes</button>
+  <button onclick="filtrar('serie')">Séries</button>
+  <button onclick="filtrar('anime')">Animes</button>
+</nav>
+
+<section class="catalogo">
+
+</section>
+
+<!-- PLAYER -->
+<div id="player" class="player">
+  <span id="fechar">✖</span>
+  <iframe id="video" allow="autoplay"></iframe>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FONTE -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<section class="catalogo">
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1o7z_t49zC4rbYzm5lbKQSGM-UEeavBEn/preview')">
+    <img src="assets/images/Harry1.jpg" alt="Harry Potter e a Pedra Filosofal">
+    <div>
+      <h4>Harry Potter e a Pedra Filosofal</h4>
+      <span>2001</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="serie"
+    onclick="abrirVideo('https://drive.google.com/file/d/1aPOWMY9eZdxBpD9c9keyQ7ALxDGTXlHi/preview')">
+    <img src="assets/images/doctor.jpg" alt="Doctor Who">
+    <div>
+      <h4>Doctor Who</h4>
+      <span>2005</span>
+    </div>
+  </div>
+  <div class="card" data-categoria="anime"
+    onclick="window.location.href='temporadas/naruto.html'">
+    <img src="assets/images/naruto.jpg" alt="Naruto">
+    <div>
+      <h4>Naruto</h4>
+      <span>2002</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="anime"
+    onclick="window.location.href='temporadas/neon.html'">
+    <img src="assets/images/neon2.webp" alt="Neon">
+    <div>
+      <h4>Neon Genesis Evangelion</h4>
+      <span>1995</span>
+    </div>
+  </div>
+
+   <div class="card" data-categoria="serie"
+    onclick="window.location.href='temporadas/gambito.html'">
+    <img src="assets/images/queen.jpg" alt="gambito">
+    <div>
+      <h4>O Gambito da Rainha</h4>
+      <span>2020</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1j4Kkwkr6dRJJSrV_H_r5l5zmzQd2VDPS/preview')">
+    <img src="assets/images/F1.jpg" alt="F1 o Filme">
+    <div>
+      <h4>F1 – O Filme</h4>
+      <span>2025</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/17TZX8oqAxGdGS3A0OrlI4REvua_bOJbO/preview')">
+    <img src="assets/images/oppen.jpg" alt="Oppenheimer">
+    <div>
+      <h4>Oppenheimer</h4>
+      <span>2023</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1-k3rhJUWNF1htmeqtgHY4xLTkaPkRHDP/preview')">
+    <img src="assets/images/zack.jpg" alt="liga da justica">
+    <div>
+      <h4>
+Liga da Justiça de Zack Snyder
+</h4>
+      <span>2021</span>
+    </div>
+  </div>
+
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1jexNM-IDBFafjbV-6UmzF0kAOeMTuBXR/preview')">
+    <img src="assets/images/dune.jpg" alt="Duna Parte Dois">
+    <div>
+      <h4>Duna: Parte Dois</h4>
+      <span>2024</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1r2HkMKCqVe4FCG8KT-j4b1FJfvWB7Qzx/preview')">
+    <img src="assets/images/titanic.jpeg" alt="Titanic">
+    <div>
+      <h4>Titanic</h4>
+      <span>1997</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/10jFjElnbLF60QBCLFiI4xNhhfvRmKisd/preview')">
+    <img src="assets/images/karate.jpg" alt="karate">
+    <div>
+      <h4>Karatê Kid: Lendas</h4>
+      <span>2025</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/14Qh1W-eJKgqd4AIM3C6_F8ksevRC3Wyn/preview')">
+    <img src="assets/images/terminator.jpg" alt="terminator">
+    <div>
+      <h4>O Exterminador do Futuro</h4>
+      <span>1984</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/14VTaPADqT5sRTg52lJI4XlQCwYYRc0Kk/preview')">
+    <img src="assets/images/terminator2.jpg" alt="terminator">
+    <div>
+      <h4>O Exterminador do Futuro 2</h4>
+      <span>1991</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1loRP8o2o3rPMPQ8Iii-ICyIaHhsgIrld/preview')">
+    <img src="assets/images/star1.png" alt="star1">
+    <div>
+      <h4>Star Wars: Episódio I – A Ameaça Fantasma</h4>
+      <span>1999</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1YY5yLfAntg-aHblpgGiLYvKmnVnhKU5J/preview')">
+    <img src="assets/images/star2.webp" alt="star2">
+    <div>
+      <h4>Star Wars: Episódio II - Ataque dos Clones</h4>
+      <span>2002</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1hkS7jNa0pb0brLyopsP22qlgJvECyIka/preview')">
+    <img src="assets/images/star3.webp" alt="star3">
+    <div>
+      <h4>Star Wars: Episódio III – A Vingança dos Sith</h4>
+      <span>2005</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1vZDRk35V-NbMKFXvH7ps5SsUKB3xJr48/preiew')">
+    <img src="assets/images/star4.webp" alt="star4">
+    <div>
+      <h4>Star Wars: Episódio IV – Uma Nova Esperança</h4>
+      <span>1977</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1fgV62Bx6e3jhk-SjyU9LiY5aJZUxZFAJ/preview')">
+    <img src="assets/images/star5.webp" alt="star5">
+    <div>
+      <h4>Star Wars: Episódio V - O Império Contra-Ataca</h4>
+      <span>1980</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1GQ2jukE0oqvVjGhjw2jh9KG5eRyx5I6T/preview')">
+    <img src="assets/images/star6.webp" alt="star5">
+    <div>
+      <h4>Star Wars: Episódio VI - O Retorno de Jedi</h4>
+      <span>1983</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/12M1MDxtS3FjSvDOWnjeCGkSl636RDE6z/preview')">
+    <img src="assets/images/lion.jpg" alt="rei leão">
+    <div>
+      <h4>O Rei Leão</h4>
+      <span>2019</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1lbsC3dj29YQxggHqZY85j4erHh6VS1sM/preview')">
+    <img src="assets/images/tropa.jpg" alt="tropa">
+    <div>
+      <h4>Tropa de Elite</h4>
+      <span>2007</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1Nljp_t6P7AdSPXa9_F-MG2pXoZdiWFmq/preview')">
+    <img src="assets/images/ainda.jpg" alt="ainda">
+    <div>
+      <h4>Ainda Estou Aqui</h4>
+      <span>2024</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/16E1uznfDiz1LIDfI1knlF3oQf6HNQ4lt/preview')">
+    <img src="assets/images/tron.jpg" alt="tron">
+    <div>
+      <h4>Tron Ares</h4>
+      <span>2025</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1W5Exjqdn8SGRjUPVEYH2t6zmgLFCZv4k/preview')">
+    <img src="assets/images/evil.jpg" alt="evil">
+    <div>
+      <h4>Uma Noite Alucinante: A Morte do Demônio</h4>
+      <span>1981</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1Rnuckx3eRIzMjTLHOAjUwvT-E0yj_PPG/preview')">
+    <img src="assets/images/evil2.jpg" alt="evil">
+    <div>
+      <h4>Uma Noite Alucinante 2</h4>
+      <span>1981</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1GTBK9aLrN_lCa6dXEdPWUjyYt3k4Ks7e/preview')">
+    <img src="assets/images/angry.jpg" alt="angry">
+    <div>
+      <h4>12 Homens e uma Sentença</h4>
+      <span>1958</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/10qj5KJKtUh8gEx9O82nLNcNE9vC0Uy0T/preview')">
+    <img src="assets/images/pecado.jpg" alt="Pecadores">
+    <div>
+      <h4>Pecadores</h4>
+      <span>2025</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1-Zo7y8-UYBllwdME-SnbEVprAfGoK3y5/preview')">
+    <img src="assets/images/homem-aranha.jpg" alt="Homem-Aranha">
+    <div>
+      <h4>Homem-Aranha</h4>
+      <span>2002</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1-G8oArmIWMBSNPl_wCQJMjkDbBZxcj62/preview')">
+    <img src="assets/images/aranha2.jpg" alt="Homem-Aranha 2">
+    <div>
+      <h4>Homem-Aranha 2</h4>
+      <span>2004</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1BStPBch1Ogw_DQjHGQWK4dTCMO3zg6vN/preview')">
+    <img src="assets/images/aranha3.jpg" alt="Homem-Aranha 3">
+    <div>
+      <h4>Homem-Aranha 3</h4>
+      <span>2007</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1hrjLEbpfp1Lao6kGsfI4ftMI2phrLZ-c/preview')">
+    <img src="assets/images/inter.jpg" alt="Interestelar">
+    <div>
+      <h4>Interestelar</h4>
+      <span>2014</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1DYsCFF33qJwqVO9-F6ltsUwZ4tFhhNbR/preview')">
+    <img src="assets/images/superman.jpg" alt="Superman">
+    <div>
+      <h4>Superman</h4>
+      <span>2025</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/18F06ZQIRCDGmKTLu5VYDCqZQ9UwGOxyo/preview')">
+    <img src="assets/images/pixote.jpg" alt="Pixote A Lei do Mais Fraco">
+    <div>
+      <h4>Pixote A Lei do Mais Fraco</h4>
+      <span>1981</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1yO95NP_jn3-KLt78HIRMka6n9Mp-XIwl/preview')">
+    <img src="assets/images/spider.jpg" alt="Homem-Aranha no Aranhaverso">
+    <div>
+      <h4>Homem-Aranha no Aranhaverso</h4>
+      <span>2018</span>
+    </div>
+  </div>
+
+   <div class="card" data-categoria="serie"
+    onclick="window.location.href='temporadas/invencivel.html'">
+    <img src="assets/images/inven.jpg" alt="invencível">
+    <div>
+      <h4>invencível</h4>
+      <span>2021</span>
+    </div>
+   </div> 
+
+    <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1qtZKvSHUEIQYq86diuEW7Eby1x9U4Xes/preview')">
+    <img src="assets/images/frank.jpg" alt="Frankstein">
+    <div>
+      <h4>Frankstein</h4>
+      <span>2025</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="filme"
+    onclick="abrirVideo('https://drive.google.com/file/d/1i2koG8rP85iP6uJLU0yBkatD4VGXgW3k/preview')">
+    <img src="assets/images/the-fantastic-four.jpg" alt="Quarteto-Fantastico">
+    <div>
+      <h4>Quarteto-Fantastico</h4>
+      <span>2025</span>
+    </div>
+  </div>
+
+  <div class="card" data-categoria="serie"
+    onclick="window.location.href='temporadas/cavaleiro.html'">
+    <img src="assets/images/cavaleiro.png" alt="O Cavaleiro dos Sete Reinos">
+    <div>
+      <h4>O Cavaleiro dos Sete Reinos</h4>
+      <span>2026</span>
+    </div>
+
+  </div>
+
+</section>
+<div id="player" class="player">
+  <span id="fechar">✖</span>
+  <iframe id="video" allow="autoplay"></iframe>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Genesis Evangelion - MeuFlix</title>
+  <link rel="stylesheet" href="../style.css">
+<script src="../script.js"></script>
+
+</head>
+<body>
+
+<header class="topo">
+  <div class="logo">Neon Genesis Evangelion</div>
+  <button onclick="voltar()">⬅ Voltar</button>
+</header>
+
+<section class="episodios">
+  <h2>Temporada 1</h2>
+
+  <div class="ep" onclick="abrirVideo('https://drive.google.com/file/d/113P3JWU9ClxqX8O-6uD7_14HGBYKr6Mr/preview')">
+    Episódio 1 – O Ataque dos Anjos
+  </div>
+
+  <div class="ep" onclick="abrirVideo('https://drive.google.com/file/d/114gJuGnqbNMH63-nBlV0nOhgCtZ96U8c/preview')">
+    Episódio 2 – Teto Não Familiar
+  </div>
+
+  <div class="ep" onclick="abrirVideo('https://drive.google.com/file/d/1RIPkHIJfxok1wkaQk1i5pJ5ApH9__QFT/preview')">
+    Episódio 3 – O Telefone Que Jamais Toca
+  </div>
+
+  <div class="ep" onclick="abrirVideo('https://drive.google.com/file/d/1D2LzUOob2drbaZEtzzgERzDZh2KimuhI/preview')">
+    Episódio 4 – O Dilema do Ouriço
+  </div>
+
+  <div class="ep" onclick="abrirVideo('https://drive.google.com/file/d/1m9Kyy9LYaF3CpB9r-Uz4dz5sCzKIitXt/preview')">
+    Episódio 5 – Rei, Além de Seu Coração
+  </div>
+
+  <div class="ep" onclick="abrirVideo('https://drive.google.com/file/d/1ig9ic3tDifrPNQZjpz3Sqx5SQAj_9429/preview')">
+    Episódio 6 – Confronto em Tokyo
+  </div>
+
+</section>
+
+<!-- PLAYER (APENAS UMA VEZ) -->
+<div id="player" class="player">
+  <span onclick="fecharVideo()">✖</span>
+  <iframe id="video" allow="autoplay"></iframe>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
